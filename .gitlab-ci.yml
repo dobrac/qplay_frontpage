@@ -1,4 +1,4 @@
-image: gcr.io/kaniko-project/executor:debug
+image: ghcr.io/osscontainertools/kaniko:debug
 stages:
   - build
   - deploy
